@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T21:57:53Z",
+  "updatedAt": "2026-12-18T22:15:08Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -76,22 +76,35 @@
       "id": "teevid-live",
       "name": "TeeVid",
       "packageName": "app.ddnetcn",
-      "description": "DDNet直播观战",
+      "description": "DDNet 直播观战",
       "accent": "#FFD23F",
       "latest": {
-        "versionName": "1.0.0.30-test",
-        "versionCode": 48,
+        "versionName": "1.0.0.31-test",
+        "versionCode": 49,
         "size": 52194367,
-        "sha256": "09c5008f510029ade8332c4cbb1b1ff30b1c261fcc50a4bc9be113b4da88c1b0",
-        "publishedAt": "2026-12-18T21:57:53Z",
-        "notes": "队列7批:功能修复/导航滑动/皮肤两列/服务器首屏/设置/我的页/规范统一,深蓝星点保留",
+        "sha256": "d51e6f01a0b9570fe22ea409abc156dc101d1997c00a7f6d39e5abe30f567fe2",
+        "publishedAt": "2026-12-18T22:15:08Z",
+        "notes": "竖屏优先/官方三模式/横屏优化/删录屏",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.30-test/teevid-live-1.0.0.30-test.ling",
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.31-test/teevid-live-1.0.0.31-test.ling",
           "encSize": 52194400,
-          "encSha256": "bdfb9f51bb7be0a6dfe1702dde29b7ca344710dc55bd5011ba48cb4756ec65f4"
+          "encSha256": "0fa04f0dd20c5f55d3dd99710a1aa265c7d3ec95f796495d9665b4daa1dc3c05"
         }
       },
       "history": [
+        {
+          "versionName": "1.0.0.30-test",
+          "versionCode": 48,
+          "size": 52194367,
+          "sha256": "09c5008f510029ade8332c4cbb1b1ff30b1c261fcc50a4bc9be113b4da88c1b0",
+          "publishedAt": "2026-12-18T21:57:53Z",
+          "notes": "队列7批:功能修复/导航滑动/皮肤两列/服务器首屏/设置/我的页/规范统一,深蓝星点保留",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.30-test/teevid-live-1.0.0.30-test.ling",
+            "encSize": 52194400,
+            "encSha256": "bdfb9f51bb7be0a6dfe1702dde29b7ca344710dc55bd5011ba48cb4756ec65f4"
+          }
+        },
         {
           "versionName": "1.0.0.28-test",
           "versionCode": 46,
