@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T21:39:43Z",
+  "updatedAt": "2026-12-18T21:57:53Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -83,12 +83,12 @@
         "versionCode": 48,
         "size": 52194367,
         "sha256": "09c5008f510029ade8332c4cbb1b1ff30b1c261fcc50a4bc9be113b4da88c1b0",
-        "publishedAt": "2026-12-18T21:39:07Z",
+        "publishedAt": "2026-12-18T21:57:53Z",
         "notes": "队列7批:功能修复/导航滑动/皮肤两列/服务器首屏/设置/我的页/规范统一,深蓝星点保留",
         "asset": {
           "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.30-test/teevid-live-1.0.0.30-test.ling",
           "encSize": 52194400,
-          "encSha256": "e35b5021449b7e640bcf0409219fde2e565a304351362cdac441be8c1099e2b3"
+          "encSha256": "bdfb9f51bb7be0a6dfe1702dde29b7ca344710dc55bd5011ba48cb4756ec65f4"
         }
       },
       "history": [
