@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T21:29:09Z",
+  "updatedAt": "2026-12-18T21:39:07Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -63,21 +63,34 @@
       "name": "TeeVid",
       "packageName": "app.ddnetcn",
       "description": "DDNet直播观战",
-      "accent": "#F2C94C",
+      "accent": "#FFD23F",
       "latest": {
-        "versionName": "1.0.0.28-test",
-        "versionCode": 46,
+        "versionName": "1.0.0.30-test",
+        "versionCode": 48,
         "size": 52194367,
-        "sha256": "bf64a2e17108f8f377b4cf88017dab57ca67585cf0aee71963bb0feac75194f3",
-        "publishedAt": "2026-12-18T21:09:56Z",
-        "notes": "观看页重构:赛道仪表台新风格,横滑换台,频道抽屉,连接失败自动下一台重试",
+        "sha256": "09c5008f510029ade8332c4cbb1b1ff30b1c261fcc50a4bc9be113b4da88c1b0",
+        "publishedAt": "2026-12-18T21:39:07Z",
+        "notes": "队列7批:功能修复/导航滑动/皮肤两列/服务器首屏/设置/我的页/规范统一,深蓝星点保留",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.28-test/teevid-live-1.0.0.28-test.ling",
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.30-test/teevid-live-1.0.0.30-test.ling",
           "encSize": 52194400,
-          "encSha256": "48d163196ec8323cfa05615f85fde4c9547ce7a4c0daa3472d4d9b08eef5552d"
+          "encSha256": "e35b5021449b7e640bcf0409219fde2e565a304351362cdac441be8c1099e2b3"
         }
       },
       "history": [
+        {
+          "versionName": "1.0.0.28-test",
+          "versionCode": 46,
+          "size": 52194367,
+          "sha256": "bf64a2e17108f8f377b4cf88017dab57ca67585cf0aee71963bb0feac75194f3",
+          "publishedAt": "2026-12-18T21:09:56Z",
+          "notes": "观看页重构:赛道仪表台新风格,横滑换台,频道抽屉,连接失败自动下一台重试",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.28-test/teevid-live-1.0.0.28-test.ling",
+            "encSize": 52194400,
+            "encSha256": "48d163196ec8323cfa05615f85fde4c9547ce7a4c0daa3472d4d9b08eef5552d"
+          }
+        },
         {
           "versionName": "1.0.0.27-test",
           "versionCode": 45,
