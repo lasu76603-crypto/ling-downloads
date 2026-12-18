@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T20:45:01Z",
+  "updatedAt": "2026-12-18T21:09:56Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -46,24 +46,37 @@
     },
     {
       "id": "teevid-live",
-      "name": "TeeVid 直播版",
+      "name": "TeeVid",
       "packageName": "app.ddnetcn",
-      "description": "DDNet 直播观战，刷着看别人玩",
-      "accent": "#3ecf6e",
+      "description": "DDNet直播观战",
+      "accent": "#F2C94C",
       "latest": {
-        "versionName": "1.0.0.27-test",
-        "versionCode": 45,
+        "versionName": "1.0.0.28-test",
+        "versionCode": 46,
         "size": 52194367,
-        "sha256": "76d624cc16b41350c08a736443cfa18c0eb897b8bbe1065d314998e1c7912a98",
-        "publishedAt": "2026-12-18T20:45:01Z",
-        "notes": "横屏观战UI整合整改：按钮统一去绿圈、图标居中、模式胶囊瘦身、聊天开关移右下、顶底栏瘦身；含4条逻辑尾巴修复",
+        "sha256": "bf64a2e17108f8f377b4cf88017dab57ca67585cf0aee71963bb0feac75194f3",
+        "publishedAt": "2026-12-18T21:09:56Z",
+        "notes": "观看页重构:赛道仪表台新风格,横滑换台,频道抽屉,连接失败自动下一台重试",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.27-test/teevid-live-1.0.0.27-test.ling",
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.28-test/teevid-live-1.0.0.28-test.ling",
           "encSize": 52194400,
-          "encSha256": "69d42fcf22b8fe512b339bf899703ef16de5d391f4f81aff33232e69d9ff97bb"
+          "encSha256": "48d163196ec8323cfa05615f85fde4c9547ce7a4c0daa3472d4d9b08eef5552d"
         }
       },
       "history": [
+        {
+          "versionName": "1.0.0.27-test",
+          "versionCode": 45,
+          "size": 52194367,
+          "sha256": "76d624cc16b41350c08a736443cfa18c0eb897b8bbe1065d314998e1c7912a98",
+          "publishedAt": "2026-12-18T20:45:01Z",
+          "notes": "横屏观战UI整合整改：按钮统一去绿圈、图标居中、模式胶囊瘦身、聊天开关移右下、顶底栏瘦身；含4条逻辑尾巴修复",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.27-test/teevid-live-1.0.0.27-test.ling",
+            "encSize": 52194400,
+            "encSha256": "69d42fcf22b8fe512b339bf899703ef16de5d391f4f81aff33232e69d9ff97bb"
+          }
+        },
         {
           "versionName": "1.0.0.26-test",
           "versionCode": 44,
