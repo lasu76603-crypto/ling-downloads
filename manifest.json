@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T20:41:59Z",
+  "updatedAt": "2026-12-18T20:42:11Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -40,6 +40,27 @@
           "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/vidchat-2.3/vidchat-2.3.ling",
           "encSize": 1078876,
           "encSha256": "a7d830b6a96e31d6c1e5d299d036e01d14c3cb0238a0e4da48ff06cd01275f5e"
+        }
+      },
+      "history": []
+    },
+    {
+      "id": "teevid-live",
+      "name": "TeeVid 直播版",
+      "packageName": "app.ddnetcn",
+      "description": "DDNet 直播观战，刷着看别人玩",
+      "accent": "#3ecf6e",
+      "latest": {
+        "versionName": "1.0.0.26-test",
+        "versionCode": 44,
+        "size": 52190271,
+        "sha256": "09c31ebde539205d4117ce697f9272337ab1f342cda14284ef67b6be022d2f99",
+        "publishedAt": "2026-12-18T20:42:11Z",
+        "notes": "修了设置页返回跳回顶部、横屏按键竖排等一轮问题",
+        "asset": {
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.26-test/teevid-live-1.0.0.26-test.ling",
+          "encSize": 52190304,
+          "encSha256": "e930e6136bdaf741cf7ccbdeba10862d263c1fb0c919f6e70c99564deec6b411"
         }
       },
       "history": []
