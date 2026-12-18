@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T20:42:11Z",
+  "updatedAt": "2026-12-18T20:45:01Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -51,19 +51,33 @@
       "description": "DDNet 直播观战，刷着看别人玩",
       "accent": "#3ecf6e",
       "latest": {
-        "versionName": "1.0.0.26-test",
-        "versionCode": 44,
-        "size": 52190271,
-        "sha256": "09c31ebde539205d4117ce697f9272337ab1f342cda14284ef67b6be022d2f99",
-        "publishedAt": "2026-12-18T20:42:11Z",
-        "notes": "修了设置页返回跳回顶部、横屏按键竖排等一轮问题",
+        "versionName": "1.0.0.27-test",
+        "versionCode": 45,
+        "size": 52194367,
+        "sha256": "76d624cc16b41350c08a736443cfa18c0eb897b8bbe1065d314998e1c7912a98",
+        "publishedAt": "2026-12-18T20:45:01Z",
+        "notes": "横屏观战UI整合整改：按钮统一去绿圈、图标居中、模式胶囊瘦身、聊天开关移右下、顶底栏瘦身；含4条逻辑尾巴修复",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.26-test/teevid-live-1.0.0.26-test.ling",
-          "encSize": 52190304,
-          "encSha256": "e930e6136bdaf741cf7ccbdeba10862d263c1fb0c919f6e70c99564deec6b411"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.27-test/teevid-live-1.0.0.27-test.ling",
+          "encSize": 52194400,
+          "encSha256": "69d42fcf22b8fe512b339bf899703ef16de5d391f4f81aff33232e69d9ff97bb"
         }
       },
-      "history": []
+      "history": [
+        {
+          "versionName": "1.0.0.26-test",
+          "versionCode": 44,
+          "size": 52190271,
+          "sha256": "09c31ebde539205d4117ce697f9272337ab1f342cda14284ef67b6be022d2f99",
+          "publishedAt": "2026-12-18T20:42:11Z",
+          "notes": "修了设置页返回跳回顶部、横屏按键竖排等一轮问题",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.26-test/teevid-live-1.0.0.26-test.ling",
+            "encSize": 52190304,
+            "encSha256": "e930e6136bdaf741cf7ccbdeba10862d263c1fb0c919f6e70c99564deec6b411"
+          }
+        }
+      ]
     }
   ]
 }
