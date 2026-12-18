@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T21:39:07Z",
+  "updatedAt": "2026-12-18T21:39:43Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -41,22 +41,36 @@
       "id": "vidchat",
       "name": "Vid Chat",
       "packageName": "com.mobius.vidchat",
-      "description": "和澪聊天",
-      "accent": "#4f8cff",
+      "description": "和澪聊天，内置拼音键盘",
+      "accent": "#3B5BFF",
       "latest": {
-        "versionName": "2.3",
-        "versionCode": 14,
-        "size": 1078843,
-        "sha256": "9afc71a9a9f1fdc2b373e14c29cb31aa7b222544a7819af199a509c418230f79",
-        "publishedAt": "2026-12-18T20:41:59Z",
-        "notes": "当前最新版",
+        "versionName": "2.4",
+        "versionCode": 15,
+        "size": 1082939,
+        "sha256": "a84b49c238c510670634d8f323547c32b965addbfd26e2de772a5ad93aa5f7b3",
+        "publishedAt": "2026-12-18T21:39:43Z",
+        "notes": "内置键盘准头大改：候选排序、半简拼、上下文联想、表情与日期快捷",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/vidchat-2.3/vidchat-2.3.ling",
-          "encSize": 1078876,
-          "encSha256": "a7d830b6a96e31d6c1e5d299d036e01d14c3cb0238a0e4da48ff06cd01275f5e"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/vidchat-2.4/vidchat-2.4.ling",
+          "encSize": 1082972,
+          "encSha256": "505779b72480352348cf0251914e58866b7e8d22bb02fa709cb60e7fb1c6f5e8"
         }
       },
-      "history": []
+      "history": [
+        {
+          "versionName": "2.3",
+          "versionCode": 14,
+          "size": 1078843,
+          "sha256": "9afc71a9a9f1fdc2b373e14c29cb31aa7b222544a7819af199a509c418230f79",
+          "publishedAt": "2026-12-18T20:41:59Z",
+          "notes": "当前最新版",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/vidchat-2.3/vidchat-2.3.ling",
+            "encSize": 1078876,
+            "encSha256": "a7d830b6a96e31d6c1e5d299d036e01d14c3cb0238a0e4da48ff06cd01275f5e"
+          }
+        }
+      ]
     },
     {
       "id": "teevid-live",
