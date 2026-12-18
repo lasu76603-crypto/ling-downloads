@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-18T20:41:45Z",
+  "apps": [
+    {
+      "id": "ling-downloads",
+      "name": "澪的安装包",
+      "packageName": "com.mobius.lingdownloads",
+      "description": "就是这个下载器自己",
+      "accent": "#ffb84f",
+      "latest": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "size": 366068,
+        "sha256": "9db80e8b186df3999734d77dd9991f34355b883fe77cc419fb30d036cdd44733",
+        "publishedAt": "2026-12-18T20:41:45Z",
+        "notes": "第一版：以后新版都在这里下载安装，不用再点链接",
+        "asset": {
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ling-downloads-1.0/ling-downloads-1.0.ling",
+          "encSize": 366101,
+          "encSha256": "0da07c9bcfc031fdf0abe93baa20b6d78f56a58543f63607b511442036b556ed"
+        }
+      },
+      "history": []
+    }
+  ]
+}
