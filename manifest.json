@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T12:19:07Z",
+  "updatedAt": "2026-12-19T12:20:05Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -94,14 +94,14 @@
       "latest": {
         "versionName": "1.0.0.40-test",
         "versionCode": 58,
-        "size": 53079502,
-        "sha256": "c1815ebe085d7f7ff2915bed2139a990618871be40232a102d2b24de5fecd780",
-        "publishedAt": "2026-12-19T12:19:07Z",
-        "notes": "跨服跟随修通、武器皮肤预设",
+        "size": 52202559,
+        "sha256": "714f5b9c7ef53859850df12b6838acfdec8d7cf7855e2df8dfca77e287f6aaff",
+        "publishedAt": "2026-12-19T12:20:05Z",
+        "notes": "跨服跟随修通",
         "asset": {
           "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.40-test/teevid-live-1.0.0.40-test.ling",
-          "encSize": 53079535,
-          "encSha256": "7c68cf4a0d577fe95a332e36253a826f704652ccff16fc5b19d46c60d18712ea"
+          "encSize": 52202592,
+          "encSha256": "b8d0c9923d2df7707d1e4514ae8e57884f47617863580656e77bc80aebd74ad2"
         }
       },
       "history": [
