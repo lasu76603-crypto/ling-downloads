@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T19:07:18Z",
+  "updatedAt": "2026-12-19T19:22:46Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -176,22 +176,36 @@
       "id": "ciyuan-anime",
       "name": "次元动漫",
       "packageName": "com.example.ciyuananime",
-      "description": "动漫站 App，阶段1静态界面版",
+      "description": "动漫站 App，阶段2收藏持久化",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.0",
-        "versionCode": 1,
-        "size": 16108967,
-        "sha256": "a62753268c323ba7a7cd5e6cc5a0591ac385aace90d9c7dbdf007f03ad53e210",
-        "publishedAt": "2026-12-19T19:07:18Z",
-        "notes": "阶段1：首页/分类/搜索/详情/收藏空状态/我的，演示数据，暂不能播放",
+        "versionName": "1.1",
+        "versionCode": 2,
+        "size": 16249684,
+        "sha256": "25dcc5e8381a40a769226851fb08937bef15fe899460ed02f8ccfd3eb758f95b",
+        "publishedAt": "2026-12-19T19:22:46Z",
+        "notes": "阶段2：收藏存本地数据库，关掉重开还在；收藏页可取消收藏",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.0/ciyuan-anime-1.0.ling",
-          "encSize": 16109000,
-          "encSha256": "d5dc3cf7cbabaafb15df43d93d2894bf9ff721e73b68d64771f21f3d6f70be8c"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.1/ciyuan-anime-1.1.ling",
+          "encSize": 16249717,
+          "encSha256": "8beb2811503ba90388fffbd73a0cecc2ca145554b3a6a90d23711355f0cc371b"
         }
       },
-      "history": []
+      "history": [
+        {
+          "versionName": "1.0",
+          "versionCode": 1,
+          "size": 16108967,
+          "sha256": "a62753268c323ba7a7cd5e6cc5a0591ac385aace90d9c7dbdf007f03ad53e210",
+          "publishedAt": "2026-12-19T19:07:18Z",
+          "notes": "阶段1：首页/分类/搜索/详情/收藏空状态/我的，演示数据，暂不能播放",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.0/ciyuan-anime-1.0.ling",
+            "encSize": 16109000,
+            "encSha256": "d5dc3cf7cbabaafb15df43d93d2894bf9ff721e73b68d64771f21f3d6f70be8c"
+          }
+        }
+      ]
     }
   ]
 }
