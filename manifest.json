@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T10:31:16Z",
+  "updatedAt": "2026-12-19T10:50:30Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -87,24 +87,37 @@
     },
     {
       "id": "teevid-live",
-      "name": "TeeVid",
+      "name": "TeeVid 直播版",
       "packageName": "app.ddnetcn",
-      "description": "DDNet直播观战",
-      "accent": "#FFD23F",
+      "description": "DDNet 直播观战，刷着看别人玩",
+      "accent": "#3ecf6e",
       "latest": {
-        "versionName": "1.0.0.36-test",
-        "versionCode": 54,
-        "size": 52194367,
-        "sha256": "f0abf52dfe81af5ac9255490675accf1ceb81271a2d646f18eea09b10b102dff",
-        "publishedAt": "2026-12-19T10:31:16Z",
-        "notes": "开关外框常态/皮肤小卡按钮并排/频道放宽48台/帧率只显示Hz",
+        "versionName": "1.0.0.37-test",
+        "versionCode": 55,
+        "size": 52202559,
+        "sha256": "ef2c1b7aa7a22016f64ea82d629796780c959af63a8d6c62642ae7a683cba062",
+        "publishedAt": "2026-12-19T10:50:30Z",
+        "notes": "跨服跟随：选中对象换图自动跟过去；输入框缩短；切后台/截图回来不重新加载不闪官方菜单；画面流畅优化",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.36-test/teevid-live-1.0.0.36-test.ling",
-          "encSize": 52194400,
-          "encSha256": "01a811f1654d3325edba64bf6cc8506761379f3d3519d453247aae1e86cb083f"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.37-test/teevid-live-1.0.0.37-test.ling",
+          "encSize": 52202592,
+          "encSha256": "2c977ed87ad60765ca4b7f2420e57a9c66ec7e873da35de9654fd4b8e43b3346"
         }
       },
       "history": [
+        {
+          "versionName": "1.0.0.36-test",
+          "versionCode": 54,
+          "size": 52194367,
+          "sha256": "f0abf52dfe81af5ac9255490675accf1ceb81271a2d646f18eea09b10b102dff",
+          "publishedAt": "2026-12-19T10:31:16Z",
+          "notes": "开关外框常态/皮肤小卡按钮并排/频道放宽48台/帧率只显示Hz",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.36-test/teevid-live-1.0.0.36-test.ling",
+            "encSize": 52194400,
+            "encSha256": "01a811f1654d3325edba64bf6cc8506761379f3d3519d453247aae1e86cb083f"
+          }
+        },
         {
           "versionName": "1.0.0.35-test",
           "versionCode": 53,
@@ -155,19 +168,6 @@
             "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.32-test/teevid-live-1.0.0.32-test.ling",
             "encSize": 52194400,
             "encSha256": "617ede28e01c2fd1082af0a7ce696c0e9cb6fd00046d766cbb55afc80cf586a5"
-          }
-        },
-        {
-          "versionName": "1.0.0.31-test",
-          "versionCode": 49,
-          "size": 52194367,
-          "sha256": "d51e6f01a0b9570fe22ea409abc156dc101d1997c00a7f6d39e5abe30f567fe2",
-          "publishedAt": "2026-12-18T22:15:08Z",
-          "notes": "竖屏优先/官方三模式/横屏优化/删录屏",
-          "asset": {
-            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/teevid-live-1.0.0.31-test/teevid-live-1.0.0.31-test.ling",
-            "encSize": 52194400,
-            "encSha256": "0fa04f0dd20c5f55d3dd99710a1aa265c7d3ec95f796495d9665b4daa1dc3c05"
           }
         }
       ]
