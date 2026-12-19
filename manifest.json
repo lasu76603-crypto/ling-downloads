@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T19:57:12Z",
+  "updatedAt": "2026-12-19T21:11:38Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -245,6 +245,27 @@
           }
         }
       ]
+    },
+    {
+      "id": "venera-ling",
+      "name": "Venera·澪",
+      "packageName": "com.mobius.venera.ui",
+      "description": "漫画阅读器换皮版",
+      "accent": "#35B6D9",
+      "latest": {
+        "versionName": "1.6.3",
+        "versionCode": 1632,
+        "size": 18396150,
+        "sha256": "55bec286a14c5ef480c48a9133e16662df159d005b2648bffcfca7a267ed5a28",
+        "publishedAt": "2026-12-19T21:11:38Z",
+        "notes": "深墨蓝换皮版：默认深色、青蓝强调、漫画卡片大圆角柔阴影、底栏胶囊选中、阅读器工具栏跟主题、无可见滚动条；与原版共存安装",
+        "asset": {
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.3/venera-ling-1.6.3.ling",
+          "encSize": 18396183,
+          "encSha256": "2bfcd1be0e213e563faa80280df700c8571da29059e59b6a59933489b40692c5"
+        }
+      },
+      "history": []
     }
   ]
 }
