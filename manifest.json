@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T19:40:56Z",
+  "updatedAt": "2026-12-19T19:54:52Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -176,22 +176,35 @@
       "id": "ciyuan-anime",
       "name": "次元动漫",
       "packageName": "com.example.ciyuananime",
-      "description": "动漫站 App，阶段3播放器",
+      "description": "动漫站 App，阶段4历史",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.2",
-        "versionCode": 3,
-        "size": 25533063,
-        "sha256": "83df39c630bc9a08f3b9223ed11ca77f90ca4f8b62e11d11bdbf8866147726e1",
-        "publishedAt": "2026-12-19T19:40:56Z",
-        "notes": "阶段3：播放器，演示视频打包内置；上下集/倍速/横屏/选集，进度自动记、回来接着看",
+        "versionName": "1.3",
+        "versionCode": 4,
+        "size": 25549506,
+        "sha256": "7acb650a521539f6742a6249472345f0cee8e235fdf0427f72ecad7e39c1e757",
+        "publishedAt": "2026-12-19T19:54:52Z",
+        "notes": "阶段4：观看历史，看到第几集一目了然，点一下接着看，可删单条/清空",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.2/ciyuan-anime-1.2.ling",
-          "encSize": 25533096,
-          "encSha256": "112fc04731c85971806439594b492aaf345559eca4020e2a64538f43a17abef9"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.3/ciyuan-anime-1.3.ling",
+          "encSize": 25549539,
+          "encSha256": "cadaf41c52c5c182198e2c33f19ab04415ebe38c43d1d849c19b06cb3297e1fa"
         }
       },
       "history": [
+        {
+          "versionName": "1.2",
+          "versionCode": 3,
+          "size": 25533063,
+          "sha256": "83df39c630bc9a08f3b9223ed11ca77f90ca4f8b62e11d11bdbf8866147726e1",
+          "publishedAt": "2026-12-19T19:40:56Z",
+          "notes": "阶段3：播放器，演示视频打包内置；上下集/倍速/横屏/选集，进度自动记、回来接着看",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.2/ciyuan-anime-1.2.ling",
+            "encSize": 25533096,
+            "encSha256": "112fc04731c85971806439594b492aaf345559eca4020e2a64538f43a17abef9"
+          }
+        },
         {
           "versionName": "1.1",
           "versionCode": 2,
