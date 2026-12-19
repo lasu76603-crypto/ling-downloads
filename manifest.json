@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T19:22:46Z",
+  "updatedAt": "2026-12-19T19:40:56Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -176,22 +176,35 @@
       "id": "ciyuan-anime",
       "name": "次元动漫",
       "packageName": "com.example.ciyuananime",
-      "description": "动漫站 App，阶段2收藏持久化",
+      "description": "动漫站 App，阶段3播放器",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.1",
-        "versionCode": 2,
-        "size": 16249684,
-        "sha256": "25dcc5e8381a40a769226851fb08937bef15fe899460ed02f8ccfd3eb758f95b",
-        "publishedAt": "2026-12-19T19:22:46Z",
-        "notes": "阶段2：收藏存本地数据库，关掉重开还在；收藏页可取消收藏",
+        "versionName": "1.2",
+        "versionCode": 3,
+        "size": 25533063,
+        "sha256": "83df39c630bc9a08f3b9223ed11ca77f90ca4f8b62e11d11bdbf8866147726e1",
+        "publishedAt": "2026-12-19T19:40:56Z",
+        "notes": "阶段3：播放器，演示视频打包内置；上下集/倍速/横屏/选集，进度自动记、回来接着看",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.1/ciyuan-anime-1.1.ling",
-          "encSize": 16249717,
-          "encSha256": "8beb2811503ba90388fffbd73a0cecc2ca145554b3a6a90d23711355f0cc371b"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.2/ciyuan-anime-1.2.ling",
+          "encSize": 25533096,
+          "encSha256": "112fc04731c85971806439594b492aaf345559eca4020e2a64538f43a17abef9"
         }
       },
       "history": [
+        {
+          "versionName": "1.1",
+          "versionCode": 2,
+          "size": 16249684,
+          "sha256": "25dcc5e8381a40a769226851fb08937bef15fe899460ed02f8ccfd3eb758f95b",
+          "publishedAt": "2026-12-19T19:22:46Z",
+          "notes": "阶段2：收藏存本地数据库，关掉重开还在；收藏页可取消收藏",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.1/ciyuan-anime-1.1.ling",
+            "encSize": 16249717,
+            "encSha256": "8beb2811503ba90388fffbd73a0cecc2ca145554b3a6a90d23711355f0cc371b"
+          }
+        },
         {
           "versionName": "1.0",
           "versionCode": 1,
