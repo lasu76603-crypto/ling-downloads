@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T16:34:48Z",
+  "updatedAt": "2026-12-19T19:07:18Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -171,6 +171,27 @@
           }
         }
       ]
+    },
+    {
+      "id": "ciyuan-anime",
+      "name": "次元动漫",
+      "packageName": "com.example.ciyuananime",
+      "description": "动漫站 App，阶段1静态界面版",
+      "accent": "#9875F5",
+      "latest": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "size": 16108967,
+        "sha256": "a62753268c323ba7a7cd5e6cc5a0591ac385aace90d9c7dbdf007f03ad53e210",
+        "publishedAt": "2026-12-19T19:07:18Z",
+        "notes": "阶段1：首页/分类/搜索/详情/收藏空状态/我的，演示数据，暂不能播放",
+        "asset": {
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.0/ciyuan-anime-1.0.ling",
+          "encSize": 16109000,
+          "encSha256": "d5dc3cf7cbabaafb15df43d93d2894bf9ff721e73b68d64771f21f3d6f70be8c"
+        }
+      },
+      "history": []
     }
   ]
 }
