@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T19:54:52Z",
+  "updatedAt": "2026-12-19T19:57:12Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -176,22 +176,35 @@
       "id": "ciyuan-anime",
       "name": "次元动漫",
       "packageName": "com.example.ciyuananime",
-      "description": "动漫站 App，阶段4历史",
+      "description": "动漫站 App，四阶段完成",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.3",
-        "versionCode": 4,
+        "versionName": "1.4",
+        "versionCode": 5,
         "size": 25549506,
-        "sha256": "7acb650a521539f6742a6249472345f0cee8e235fdf0427f72ecad7e39c1e757",
-        "publishedAt": "2026-12-19T19:54:52Z",
-        "notes": "阶段4：观看历史，看到第几集一目了然，点一下接着看，可删单条/清空",
+        "sha256": "089bbfc13f2c5a39fc9b73132517ee713265452c7d923a6216c09b9969d750ee",
+        "publishedAt": "2026-12-19T19:57:12Z",
+        "notes": "四阶段完成版：首页/分类/搜索/详情/收藏/播放器/历史，打磨清理",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.3/ciyuan-anime-1.3.ling",
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.4/ciyuan-anime-1.4.ling",
           "encSize": 25549539,
-          "encSha256": "cadaf41c52c5c182198e2c33f19ab04415ebe38c43d1d849c19b06cb3297e1fa"
+          "encSha256": "f3830e737f556212d35b77411c544a9093f9bb7d57f98aea65bb07195c2ba8b8"
         }
       },
       "history": [
+        {
+          "versionName": "1.3",
+          "versionCode": 4,
+          "size": 25549506,
+          "sha256": "7acb650a521539f6742a6249472345f0cee8e235fdf0427f72ecad7e39c1e757",
+          "publishedAt": "2026-12-19T19:54:52Z",
+          "notes": "阶段4：观看历史，看到第几集一目了然，点一下接着看，可删单条/清空",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.3/ciyuan-anime-1.3.ling",
+            "encSize": 25549539,
+            "encSha256": "cadaf41c52c5c182198e2c33f19ab04415ebe38c43d1d849c19b06cb3297e1fa"
+          }
+        },
         {
           "versionName": "1.2",
           "versionCode": 3,
