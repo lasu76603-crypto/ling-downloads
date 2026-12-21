@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T18:59:41Z",
+  "updatedAt": "2026-12-21T19:40:34Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -263,22 +263,35 @@
       "id": "venera-ling",
       "name": "Venera·澪",
       "packageName": "com.mobius.venera.ui",
-      "description": "Venera 漫画阅读器 UI 魔改版",
+      "description": "漫画阅读器深蓝黄主题版",
       "accent": "#FFC93C",
       "latest": {
-        "versionName": "1.6.6",
-        "versionCode": 1662,
-        "size": 18406290,
-        "sha256": "ccb9deb7560df455ec080df12f9bf613a061c9faf7aeb5d14db4c18d6e9057b0",
-        "publishedAt": "2026-12-21T06:17:39Z",
-        "notes": "分类页深蓝改版：分类块去土黄、排行宽入口、点按反馈；全局容器色修深蓝",
+        "versionName": "1.6.7",
+        "versionCode": 1672,
+        "size": 18411394,
+        "sha256": "4cfeef4924d47e818d379dff4a449c0a401bf3e769728944ad2f0cce9543f6bf",
+        "publishedAt": "2026-12-21T19:40:34Z",
+        "notes": "分类页复审修复+详情页改版",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.6/venera-ling-1.6.6.ling",
-          "encSize": 18406323,
-          "encSha256": "3b3895b9f1dafca71d0f144ff9df3983697ab975174eeaf24e6089be45ecd82d"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.7/venera-ling-1.6.7.ling",
+          "encSize": 18411427,
+          "encSha256": "d4b8e71612e20299cef4e1576812ff85edc37eebd404a3c6357d742c6174e7bd"
         }
       },
       "history": [
+        {
+          "versionName": "1.6.6",
+          "versionCode": 1662,
+          "size": 18406290,
+          "sha256": "ccb9deb7560df455ec080df12f9bf613a061c9faf7aeb5d14db4c18d6e9057b0",
+          "publishedAt": "2026-12-21T06:17:39Z",
+          "notes": "分类页深蓝改版：分类块去土黄、排行宽入口、点按反馈；全局容器色修深蓝",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.6/venera-ling-1.6.6.ling",
+            "encSize": 18406323,
+            "encSha256": "3b3895b9f1dafca71d0f144ff9df3983697ab975174eeaf24e6089be45ecd82d"
+          }
+        },
         {
           "versionName": "1.6.5",
           "versionCode": 1652,
