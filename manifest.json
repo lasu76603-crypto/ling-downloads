@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T06:17:39Z",
+  "updatedAt": "2026-12-21T18:59:41Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -9,19 +9,32 @@
       "description": "就是这个下载器自己",
       "accent": "#ffb84f",
       "latest": {
-        "versionName": "2.1",
-        "versionCode": 3,
-        "size": 390515,
-        "sha256": "65c0578a104e7df4a158f48d1832132b98c37b7c02afc24e98b8340e7de619b6",
-        "publishedAt": "2026-12-19T05:38:35Z",
-        "notes": "去掉说明小字，装完自动删包",
+        "versionName": "2.2",
+        "versionCode": 4,
+        "size": 398707,
+        "sha256": "514493290b6fb59200729446cb6f30eedb9c116cf7f7eff852f82c7aa3c1e6da",
+        "publishedAt": "2026-12-21T18:59:41Z",
+        "notes": "锁导航、清单校验、刷新修复、重装",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ling-downloads-2.1/ling-downloads-2.1.ling",
-          "encSize": 390548,
-          "encSha256": "5ad9d3313c623a0fa1d2a3fb33ccd39d5be12677323893cd97febd7ba9e1e300"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ling-downloads-2.2/ling-downloads-2.2.ling",
+          "encSize": 398740,
+          "encSha256": "92862c2647bdc929f5774decfdb1e41e59ee80f0bba25179018d51f3ed2ae53c"
         }
       },
       "history": [
+        {
+          "versionName": "2.1",
+          "versionCode": 3,
+          "size": 390515,
+          "sha256": "65c0578a104e7df4a158f48d1832132b98c37b7c02afc24e98b8340e7de619b6",
+          "publishedAt": "2026-12-19T05:38:35Z",
+          "notes": "去掉说明小字，装完自动删包",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ling-downloads-2.1/ling-downloads-2.1.ling",
+            "encSize": 390548,
+            "encSha256": "5ad9d3313c623a0fa1d2a3fb33ccd39d5be12677323893cd97febd7ba9e1e300"
+          }
+        },
         {
           "versionName": "2.0",
           "versionCode": 2,
