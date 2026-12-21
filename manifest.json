@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T20:40:38Z",
+  "updatedAt": "2026-12-21T20:42:11Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -194,14 +194,14 @@
       "latest": {
         "versionName": "1.6",
         "versionCode": 7,
-        "size": 25631672,
-        "sha256": "970b70ab03d95bb05280627875d1ff6dcdcb26de112fb3a68385e7aec3c2fac4",
-        "publishedAt": "2026-12-21T20:40:38Z",
-        "notes": "资源管理中心：内置源列表、启用禁用编辑删除排序、单仓多仓识别展开",
+        "size": 25723244,
+        "sha256": "512d619e3e7fb25184fc6a374f4a2a095a19e4648c9d949f0268892adae35f83",
+        "publishedAt": "2026-12-21T20:42:11Z",
+        "notes": "资源管理中心+免责声明",
         "asset": {
           "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.6/ciyuan-anime-1.6.ling",
-          "encSize": 25631705,
-          "encSha256": "e58841c55f165fd44f0540f728ddc350af557985a4a3a138e9661e43ca97d936"
+          "encSize": 25723277,
+          "encSha256": "2ddb600fce35f642b63dbda03f5d2cef38fe7d246d53397362dea7f1feb27104"
         }
       },
       "history": [
