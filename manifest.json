@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T22:00:02Z",
+  "updatedAt": "2026-12-21T22:37:31Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -358,6 +358,27 @@
           }
         }
       ]
+    },
+    {
+      "id": "huanfan",
+      "name": "HuanFan",
+      "packageName": "com.mobius.huanfan",
+      "description": "",
+      "accent": "#2454D8",
+      "latest": {
+        "versionName": "1.0",
+        "versionCode": 1,
+        "size": 14513631,
+        "sha256": "6ef48c0b3d5c8ca24128413caa9d065054452fa85b3b1e36d61b5891ed5db068",
+        "publishedAt": "2026-12-21T22:37:31Z",
+        "notes": "看番App第一版：真番剧资料、自己放源、播放器全套",
+        "asset": {
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-1.0/huanfan-1.0.ling",
+          "encSize": 14513664,
+          "encSha256": "3725adf8938be979cd7a78e0ee465a2e0bd8d6ee5e3abdcde11e8a13b28fb097"
+        }
+      },
+      "history": []
     }
   ]
 }
