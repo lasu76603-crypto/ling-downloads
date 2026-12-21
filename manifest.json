@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T22:37:31Z",
+  "updatedAt": "2026-12-21T22:52:02Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -279,19 +279,32 @@
       "description": "漫画阅读器 UI 魔改版",
       "accent": "#FFC93C",
       "latest": {
-        "versionName": "1.6.9",
-        "versionCode": 1692,
-        "size": 18417914,
-        "sha256": "bcd6dc5508a5f427310d3fea7d5fad16868a0fec6ca41c3711007df2f12bf0e8",
-        "publishedAt": "2026-12-21T22:00:02Z",
-        "notes": "主页布局优化、底栏胶囊轻量化、修拖进度条卡住、大审查修复",
+        "versionName": "1.6.10",
+        "versionCode": 1702,
+        "size": 18414194,
+        "sha256": "1c8aec799b2997af6abf4656ab2bf17083d543f7302025749f08ae46cecfc1a6",
+        "publishedAt": "2026-12-21T22:52:02Z",
+        "notes": "回退到 1.6.8 内容（撤下 1.6.9 主页优化/进度条修复/大审查）",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.9/venera-ling-1.6.9.ling",
-          "encSize": 18417947,
-          "encSha256": "cc2ab7c7e7fafcc9d1e4bc0bda7176031ca4a0fde531e132f45c749984f4911a"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.10/venera-ling-1.6.10.ling",
+          "encSize": 18414227,
+          "encSha256": "9a0e1b1ed0b0ee09404a7ebfe8a58be2e58f2f683a215aa43841e76a24d44ed3"
         }
       },
       "history": [
+        {
+          "versionName": "1.6.9",
+          "versionCode": 1692,
+          "size": 18417914,
+          "sha256": "bcd6dc5508a5f427310d3fea7d5fad16868a0fec6ca41c3711007df2f12bf0e8",
+          "publishedAt": "2026-12-21T22:00:02Z",
+          "notes": "主页布局优化、底栏胶囊轻量化、修拖进度条卡住、大审查修复",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.9/venera-ling-1.6.9.ling",
+            "encSize": 18417947,
+            "encSha256": "cc2ab7c7e7fafcc9d1e4bc0bda7176031ca4a0fde531e132f45c749984f4911a"
+          }
+        },
         {
           "versionName": "1.6.8",
           "versionCode": 1682,
@@ -342,19 +355,6 @@
             "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.5/venera-ling-1.6.5.ling",
             "encSize": 18406051,
             "encSha256": "4fe744ded07edf4c3b1c9620adbed6018f538b660ea95c815703d54732794230"
-          }
-        },
-        {
-          "versionName": "1.6.4",
-          "versionCode": 1642,
-          "size": 18404502,
-          "sha256": "c319bc7352e9fe9f34f6621306c771e33d2c0bf92189db63aaa829dc6999604b",
-          "publishedAt": "2026-12-19T21:59:46Z",
-          "notes": "TeeVid风格：深蓝星点+主题黄，底栏黄色胶囊可按住拖动切换，弹窗深蓝，阅读器黄进度",
-          "asset": {
-            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.4/venera-ling-1.6.4.ling",
-            "encSize": 18404535,
-            "encSha256": "8ce139050bf436079c3863e6535b21d8990a4e70df9eda5eece77769acc7fc90"
           }
         }
       ]
