@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T22:52:02Z",
+  "updatedAt": "2026-12-21T22:58:41Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -192,19 +192,32 @@
       "description": "通用影视播放器",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.8",
-        "versionCode": 9,
-        "size": 26086744,
-        "sha256": "7b6a1aad0556c1b957a879019920ab0c00e739162d990174e0025ff9d8d5cadc",
-        "publishedAt": "2026-12-21T21:09:56Z",
-        "notes": "播放界面按REA结构重做，内置源全去掉，添加源自动拉取解析",
+        "versionName": "1.9",
+        "versionCode": 10,
+        "size": 26119508,
+        "sha256": "b9ac3d358bd3d8fe4fefabadefe4be5c8d2d36ee89edccabb40e6cd1b001b1cd",
+        "publishedAt": "2026-12-21T22:58:41Z",
+        "notes": "首页搜索详情接Bangumi真番剧资料",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.8/ciyuan-anime-1.8.ling",
-          "encSize": 26086777,
-          "encSha256": "a9d3b2befb198264ca93a424a8e54ef3e512b8bbb284f338761cfc23aec1de6a"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.9/ciyuan-anime-1.9.ling",
+          "encSize": 26119541,
+          "encSha256": "4a79d2064d9cb8a667a0b03ac8f134f928420e18bd606ec713e9a528cf4a0e25"
         }
       },
       "history": [
+        {
+          "versionName": "1.8",
+          "versionCode": 9,
+          "size": 26086744,
+          "sha256": "7b6a1aad0556c1b957a879019920ab0c00e739162d990174e0025ff9d8d5cadc",
+          "publishedAt": "2026-12-21T21:09:56Z",
+          "notes": "播放界面按REA结构重做，内置源全去掉，添加源自动拉取解析",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.8/ciyuan-anime-1.8.ling",
+            "encSize": 26086777,
+            "encSha256": "a9d3b2befb198264ca93a424a8e54ef3e512b8bbb284f338761cfc23aec1de6a"
+          }
+        },
         {
           "versionName": "1.7",
           "versionCode": 8,
@@ -255,19 +268,6 @@
             "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.4/ciyuan-anime-1.4.ling",
             "encSize": 25549539,
             "encSha256": "f3830e737f556212d35b77411c544a9093f9bb7d57f98aea65bb07195c2ba8b8"
-          }
-        },
-        {
-          "versionName": "1.3",
-          "versionCode": 4,
-          "size": 25549506,
-          "sha256": "7acb650a521539f6742a6249472345f0cee8e235fdf0427f72ecad7e39c1e757",
-          "publishedAt": "2026-12-19T19:54:52Z",
-          "notes": "阶段4：观看历史，看到第几集一目了然，点一下接着看，可删单条/清空",
-          "asset": {
-            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.3/ciyuan-anime-1.3.ling",
-            "encSize": 25549539,
-            "encSha256": "cadaf41c52c5c182198e2c33f19ab04415ebe38c43d1d849c19b06cb3297e1fa"
           }
         }
       ]
