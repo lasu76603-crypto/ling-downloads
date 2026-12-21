@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T20:52:46Z",
+  "updatedAt": "2026-12-21T21:09:56Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -192,19 +192,32 @@
       "description": "通用影视播放器",
       "accent": "#9875F5",
       "latest": {
-        "versionName": "1.7",
-        "versionCode": 8,
-        "size": 26347454,
-        "sha256": "c2b4fde2bef7200dfa1355f148e03675bbf0d96f167609507972c30c6ae00b34",
-        "publishedAt": "2026-12-21T20:52:46Z",
-        "notes": "改名HuanYing通用播放器，新图标，双击快进退10秒，长按2倍速",
+        "versionName": "1.8",
+        "versionCode": 9,
+        "size": 26086744,
+        "sha256": "7b6a1aad0556c1b957a879019920ab0c00e739162d990174e0025ff9d8d5cadc",
+        "publishedAt": "2026-12-21T21:09:56Z",
+        "notes": "播放界面按REA结构重做，内置源全去掉，添加源自动拉取解析",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.7/ciyuan-anime-1.7.ling",
-          "encSize": 26347487,
-          "encSha256": "19d3588ec6950071e9f559bc70651c7cf4c9b46ea42a9d3aaa1841a382141639"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.8/ciyuan-anime-1.8.ling",
+          "encSize": 26086777,
+          "encSha256": "a9d3b2befb198264ca93a424a8e54ef3e512b8bbb284f338761cfc23aec1de6a"
         }
       },
       "history": [
+        {
+          "versionName": "1.7",
+          "versionCode": 8,
+          "size": 26347454,
+          "sha256": "c2b4fde2bef7200dfa1355f148e03675bbf0d96f167609507972c30c6ae00b34",
+          "publishedAt": "2026-12-21T20:52:46Z",
+          "notes": "改名HuanYing通用播放器，新图标，双击快进退10秒，长按2倍速",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.7/ciyuan-anime-1.7.ling",
+            "encSize": 26347487,
+            "encSha256": "19d3588ec6950071e9f559bc70651c7cf4c9b46ea42a9d3aaa1841a382141639"
+          }
+        },
         {
           "versionName": "1.6",
           "versionCode": 7,
@@ -255,19 +268,6 @@
             "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.3/ciyuan-anime-1.3.ling",
             "encSize": 25549539,
             "encSha256": "cadaf41c52c5c182198e2c33f19ab04415ebe38c43d1d849c19b06cb3297e1fa"
-          }
-        },
-        {
-          "versionName": "1.2",
-          "versionCode": 3,
-          "size": 25533063,
-          "sha256": "83df39c630bc9a08f3b9223ed11ca77f90ca4f8b62e11d11bdbf8866147726e1",
-          "publishedAt": "2026-12-19T19:40:56Z",
-          "notes": "阶段3：播放器，演示视频打包内置；上下集/倍速/横屏/选集，进度自动记、回来接着看",
-          "asset": {
-            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/ciyuan-anime-1.2/ciyuan-anime-1.2.ling",
-            "encSize": 25533096,
-            "encSha256": "112fc04731c85971806439594b492aaf345559eca4020e2a64538f43a17abef9"
           }
         }
       ]
