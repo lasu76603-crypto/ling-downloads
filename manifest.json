@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T07:52:43Z",
+  "updatedAt": "2026-12-21T06:17:39Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -253,19 +253,32 @@
       "description": "Venera 漫画阅读器 UI 魔改版",
       "accent": "#FFC93C",
       "latest": {
-        "versionName": "1.6.5",
-        "versionCode": 1652,
-        "size": 18406018,
-        "sha256": "04440b7087a03dbb7dc07228602714ae021e35b00268e7e219fd941446c274d5",
-        "publishedAt": "2026-12-20T07:52:43Z",
-        "notes": "去掉星点，纯深蓝底；导航栏选中改黄色描边大胶囊",
+        "versionName": "1.6.6",
+        "versionCode": 1662,
+        "size": 18406290,
+        "sha256": "ccb9deb7560df455ec080df12f9bf613a061c9faf7aeb5d14db4c18d6e9057b0",
+        "publishedAt": "2026-12-21T06:17:39Z",
+        "notes": "分类页深蓝改版：分类块去土黄、排行宽入口、点按反馈；全局容器色修深蓝",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.5/venera-ling-1.6.5.ling",
-          "encSize": 18406051,
-          "encSha256": "4fe744ded07edf4c3b1c9620adbed6018f538b660ea95c815703d54732794230"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.6/venera-ling-1.6.6.ling",
+          "encSize": 18406323,
+          "encSha256": "3b3895b9f1dafca71d0f144ff9df3983697ab975174eeaf24e6089be45ecd82d"
         }
       },
       "history": [
+        {
+          "versionName": "1.6.5",
+          "versionCode": 1652,
+          "size": 18406018,
+          "sha256": "04440b7087a03dbb7dc07228602714ae021e35b00268e7e219fd941446c274d5",
+          "publishedAt": "2026-12-20T07:52:43Z",
+          "notes": "去掉星点，纯深蓝底；导航栏选中改黄色描边大胶囊",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/venera-ling-1.6.5/venera-ling-1.6.5.ling",
+            "encSize": 18406051,
+            "encSha256": "4fe744ded07edf4c3b1c9620adbed6018f538b660ea95c815703d54732794230"
+          }
+        },
         {
           "versionName": "1.6.4",
           "versionCode": 1642,
