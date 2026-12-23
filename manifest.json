@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T18:29:34Z",
+  "updatedAt": "2026-12-23T20:28:01Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -366,19 +366,32 @@
       "description": "Animeko 衍生版（AGPL-3.0），无内置源",
       "accent": "#7B5CFF",
       "latest": {
-        "versionName": "2.0.3",
-        "versionCode": 50410,
-        "size": 34380345,
-        "sha256": "12ec8b1c53e02384ea6eea09786e4e75083c7a98b32140e739972a829cd9454d",
-        "publishedAt": "2026-12-23T18:29:34Z",
-        "notes": "改名 Animeko X+原图标，去登录/评论/广告，导航收敛",
+        "versionName": "2.0.4",
+        "versionCode": 50411,
+        "size": 34392633,
+        "sha256": "3de4fc6bf4d551e707d4bdf4912ac0306021470406c3e07bce8a6fd216b441bd",
+        "publishedAt": "2026-12-23T20:28:01Z",
+        "notes": "杂志排版风+导航四项(推荐/时间表/追番/我的)+我的页",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.3/huanfan-2.0.3.ling",
-          "encSize": 34380378,
-          "encSha256": "f85740e82488c3f086b8e60dd773b96f35dabeb354c7cd890c2366435f7c796b"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.4/huanfan-2.0.4.ling",
+          "encSize": 34392666,
+          "encSha256": "7813bc91f977c051d79070928666288148dfc85f39ee9088e6298124219ad6ba"
         }
       },
       "history": [
+        {
+          "versionName": "2.0.3",
+          "versionCode": 50410,
+          "size": 34380345,
+          "sha256": "12ec8b1c53e02384ea6eea09786e4e75083c7a98b32140e739972a829cd9454d",
+          "publishedAt": "2026-12-23T18:29:34Z",
+          "notes": "改名 Animeko X+原图标，去登录/评论/广告，导航收敛",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.3/huanfan-2.0.3.ling",
+            "encSize": 34380378,
+            "encSha256": "f85740e82488c3f086b8e60dd773b96f35dabeb354c7cd890c2366435f7c796b"
+          }
+        },
         {
           "versionName": "2.0.2",
           "versionCode": 50409,
