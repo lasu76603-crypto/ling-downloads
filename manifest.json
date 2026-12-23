@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T11:03:10Z",
+  "updatedAt": "2026-12-23T13:33:17Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -366,19 +366,32 @@
       "description": "看番软件",
       "accent": "#7B5CFF",
       "latest": {
-        "versionName": "2.0.0",
-        "versionCode": 50407,
-        "size": 34732664,
-        "sha256": "213914f0338030381f9d585e49c701ecdce8cc6415a7a22e748454792c13af7c",
-        "publishedAt": "2026-12-23T11:03:10Z",
-        "notes": "Animeko 底座魔改版：玻璃导航可拖、OLED 纯黑、无内置源",
+        "versionName": "2.0.1",
+        "versionCode": 50408,
+        "size": 34699896,
+        "sha256": "eedd897e28a1f0ef11a9118aa3a19bd527d085e7e9cd322946ac8eaee483884c",
+        "publishedAt": "2026-12-23T13:33:17Z",
+        "notes": "修复版本过期拦截；导航辉光改贴边光晕",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.0/huanfan-2.0.0.ling",
-          "encSize": 34732697,
-          "encSha256": "e91778b8f603650645c2861fb261738a1a4ec715ea6078e6e2601ed965e261af"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.1/huanfan-2.0.1.ling",
+          "encSize": 34699929,
+          "encSha256": "6740bcc02ca3578db76ed394b54ee41fb0ac2d44d4d644a66734ff45390af0cb"
         }
       },
       "history": [
+        {
+          "versionName": "2.0.0",
+          "versionCode": 50407,
+          "size": 34732664,
+          "sha256": "213914f0338030381f9d585e49c701ecdce8cc6415a7a22e748454792c13af7c",
+          "publishedAt": "2026-12-23T11:03:10Z",
+          "notes": "Animeko 底座魔改版：玻璃导航可拖、OLED 纯黑、无内置源",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.0/huanfan-2.0.0.ling",
+            "encSize": 34732697,
+            "encSha256": "e91778b8f603650645c2861fb261738a1a4ec715ea6078e6e2601ed965e261af"
+          }
+        },
         {
           "versionName": "1.0",
           "versionCode": 1,
