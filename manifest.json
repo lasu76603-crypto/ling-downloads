@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T22:58:41Z",
+  "updatedAt": "2026-12-23T11:03:10Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -363,22 +363,36 @@
       "id": "huanfan",
       "name": "HuanFan",
       "packageName": "com.mobius.huanfan",
-      "description": "",
-      "accent": "#2454D8",
+      "description": "看番软件",
+      "accent": "#7B5CFF",
       "latest": {
-        "versionName": "1.0",
-        "versionCode": 1,
-        "size": 14513631,
-        "sha256": "6ef48c0b3d5c8ca24128413caa9d065054452fa85b3b1e36d61b5891ed5db068",
-        "publishedAt": "2026-12-21T22:37:31Z",
-        "notes": "看番App第一版：真番剧资料、自己放源、播放器全套",
+        "versionName": "2.0.0",
+        "versionCode": 50407,
+        "size": 34732664,
+        "sha256": "213914f0338030381f9d585e49c701ecdce8cc6415a7a22e748454792c13af7c",
+        "publishedAt": "2026-12-23T11:03:10Z",
+        "notes": "Animeko 底座魔改版：玻璃导航可拖、OLED 纯黑、无内置源",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-1.0/huanfan-1.0.ling",
-          "encSize": 14513664,
-          "encSha256": "3725adf8938be979cd7a78e0ee465a2e0bd8d6ee5e3abdcde11e8a13b28fb097"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.0/huanfan-2.0.0.ling",
+          "encSize": 34732697,
+          "encSha256": "e91778b8f603650645c2861fb261738a1a4ec715ea6078e6e2601ed965e261af"
         }
       },
-      "history": []
+      "history": [
+        {
+          "versionName": "1.0",
+          "versionCode": 1,
+          "size": 14513631,
+          "sha256": "6ef48c0b3d5c8ca24128413caa9d065054452fa85b3b1e36d61b5891ed5db068",
+          "publishedAt": "2026-12-21T22:37:31Z",
+          "notes": "看番App第一版：真番剧资料、自己放源、播放器全套",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-1.0/huanfan-1.0.ling",
+            "encSize": 14513664,
+            "encSha256": "3725adf8938be979cd7a78e0ee465a2e0bd8d6ee5e3abdcde11e8a13b28fb097"
+          }
+        }
+      ]
     }
   ]
 }
