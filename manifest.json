@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T13:33:17Z",
+  "updatedAt": "2026-12-23T14:13:34Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -366,19 +366,32 @@
       "description": "看番软件",
       "accent": "#7B5CFF",
       "latest": {
-        "versionName": "2.0.1",
-        "versionCode": 50408,
-        "size": 34699896,
-        "sha256": "eedd897e28a1f0ef11a9118aa3a19bd527d085e7e9cd322946ac8eaee483884c",
-        "publishedAt": "2026-12-23T13:33:17Z",
-        "notes": "修复版本过期拦截；导航辉光改贴边光晕",
+        "versionName": "2.0.2",
+        "versionCode": 50409,
+        "size": 34703873,
+        "sha256": "4a65183d97e852b830db9f8dd8b95ba62f8246ab91a240729c2a53222afb4bac",
+        "publishedAt": "2026-12-23T14:13:34Z",
+        "notes": "6.3 复审修复：审源漏网清理、导航语义与拖拽落点、OLED 补黑",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.1/huanfan-2.0.1.ling",
-          "encSize": 34699929,
-          "encSha256": "6740bcc02ca3578db76ed394b54ee41fb0ac2d44d4d644a66734ff45390af0cb"
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.2/huanfan-2.0.2.ling",
+          "encSize": 34703906,
+          "encSha256": "1310b9e1e974b3e72b961ab61f0044e4e12449837e79aae22bbe2c3515611571"
         }
       },
       "history": [
+        {
+          "versionName": "2.0.1",
+          "versionCode": 50408,
+          "size": 34699896,
+          "sha256": "eedd897e28a1f0ef11a9118aa3a19bd527d085e7e9cd322946ac8eaee483884c",
+          "publishedAt": "2026-12-23T13:33:17Z",
+          "notes": "修复版本过期拦截；导航辉光改贴边光晕",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.1/huanfan-2.0.1.ling",
+            "encSize": 34699929,
+            "encSha256": "6740bcc02ca3578db76ed394b54ee41fb0ac2d44d4d644a66734ff45390af0cb"
+          }
+        },
         {
           "versionName": "2.0.0",
           "versionCode": 50407,
