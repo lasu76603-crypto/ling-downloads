@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T17:00:11Z",
+  "updatedAt": "2026-12-26T17:49:30Z",
   "apps": [
     {
       "id": "ling-downloads",
@@ -331,19 +331,32 @@
       "description": "Animeko 衍生版（AGPL-3.0），无内置源",
       "accent": "#7B5CFF",
       "latest": {
-        "versionName": "2.0.4",
-        "versionCode": 50411,
+        "versionName": "2.0.5",
+        "versionCode": 50412,
         "size": 34392633,
-        "sha256": "3de4fc6bf4d551e707d4bdf4912ac0306021470406c3e07bce8a6fd216b441bd",
-        "publishedAt": "2026-12-23T20:28:01Z",
-        "notes": "杂志排版风+导航四项(推荐/时间表/追番/我的)+我的页",
+        "sha256": "af8b5df1809e0cb35e571b273474eb8500f8307850214739ea5a48a2c884a239",
+        "publishedAt": "2026-12-26T17:49:30Z",
+        "notes": "合入反重力修复：导航拖拽取消清理/同格松手、主题切换刷新、播放器顶栏遮罩与全屏指示条位置",
         "asset": {
-          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.4/huanfan-2.0.4.ling",
+          "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.5/huanfan-2.0.5.ling",
           "encSize": 34392666,
-          "encSha256": "7813bc91f977c051d79070928666288148dfc85f39ee9088e6298124219ad6ba"
+          "encSha256": "7574bb0a15ed85309a85de76b2538bef5d9eaf260ad54f3d04029b5047d6b869"
         }
       },
       "history": [
+        {
+          "versionName": "2.0.4",
+          "versionCode": 50411,
+          "size": 34392633,
+          "sha256": "3de4fc6bf4d551e707d4bdf4912ac0306021470406c3e07bce8a6fd216b441bd",
+          "publishedAt": "2026-12-23T20:28:01Z",
+          "notes": "杂志排版风+导航四项(推荐/时间表/追番/我的)+我的页",
+          "asset": {
+            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.4/huanfan-2.0.4.ling",
+            "encSize": 34392666,
+            "encSha256": "7813bc91f977c051d79070928666288148dfc85f39ee9088e6298124219ad6ba"
+          }
+        },
         {
           "versionName": "2.0.3",
           "versionCode": 50410,
@@ -394,19 +407,6 @@
             "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-2.0.0/huanfan-2.0.0.ling",
             "encSize": 34732697,
             "encSha256": "e91778b8f603650645c2861fb261738a1a4ec715ea6078e6e2601ed965e261af"
-          }
-        },
-        {
-          "versionName": "1.0",
-          "versionCode": 1,
-          "size": 14513631,
-          "sha256": "6ef48c0b3d5c8ca24128413caa9d065054452fa85b3b1e36d61b5891ed5db068",
-          "publishedAt": "2026-12-21T22:37:31Z",
-          "notes": "看番App第一版：真番剧资料、自己放源、播放器全套",
-          "asset": {
-            "url": "https://github.com/lasu76603-crypto/ling-downloads/releases/download/huanfan-1.0/huanfan-1.0.ling",
-            "encSize": 14513664,
-            "encSha256": "3725adf8938be979cd7a78e0ee465a2e0bd8d6ee5e3abdcde11e8a13b28fb097"
           }
         }
       ]
